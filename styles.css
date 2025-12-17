@@ -1,0 +1,134 @@
+/* Reset some default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body style */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #dff4e2; /* light green background */
+    color: #000;
+}
+
+/* Header styles */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background-color: #dff4e2;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.design {
+    color: black;
+}
+
+.agency {
+    color: #f56421; /* Orange color */
+}
+
+/* Navigation styles */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Auth buttons */
+.auth-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.auth-buttons button {
+    padding: 8px 16px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.login {
+    border: 1.5px solid #009578;
+    background-color: transparent;
+    color: #009578;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.login:hover {
+    background-color: #009578;
+    color: white;
+}
+
+.register {
+    border: none;
+    background-color: #009578;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.register:hover {
+    background-color: #02774d;
+}
+
+/* Main hero section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 40px;
+}
+
+.hero-text {
+    max-width: 45%;
+}
+
+.hero-text h1 {
+    font-size: 2.7rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.get-started {
+    background-color: #27ab55;
+    color: white;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.get-started:hover {
+    background-color: #1f7a3d;
+}
+
+/* Hero image */
+.hero-image img {
+    max-width: 400px;
+    border-radius: 10px;
+}
